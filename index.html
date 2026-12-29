@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#062a30">
+<meta name="theme-color" content="#04191e">
 <title>Neha Savekar | Oracle Fusion Finance and AI Audit Apps</title>
-<meta name="description" content="Neha Savekar works on Oracle Fusion finance systems, integrations and AI audit apps. Query the projects with SQL and see measured results.">
+<meta name="description" content="Neha Savekar works on Oracle Fusion finance systems, integrations and AI audit apps. Explore the projects and try the interactive demos.">
 <style>
-/* A SQL client in deep petrol. Syntax colours carry the page: coral = keyword, gold = number, mint = string. */
-:root{color-scheme:dark;--bg:#062a30;--deep:#042025;--panel:#0b3b42;--line:#22626a;--text:#e4f2ef;--soft:#a3c9c6;--coral:#ff8d73;--gold:#ffcb47;--mint:#7ce3c0;--ink:#05252a;
+/* Syntax colours carry the page: coral = keyword, gold = number, mint = string. */
+:root{color-scheme:dark;--bg:#04191e;--deep:#062329;--panel:#0b343b;--line:#1f555c;--text:#e4f2ef;--soft:#a3c9c6;--coral:#ff8d73;--gold:#ffcb47;--mint:#7ce3c0;--ink:#05252a;
 --sans:"Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;--mono:"Cascadia Code","Cascadia Mono",ui-monospace,"SF Mono",Menlo,Consolas,"Roboto Mono",monospace}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
@@ -41,13 +41,8 @@ button:disabled{opacity:.5;cursor:default}
 .nojs button,.nojs .js{display:none!important}
 [hidden]{display:none!important}
 
-/* Hero */
-.hero{padding:4rem 0 5rem}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3rem;align-items:center}
-.role{font-size:1.35rem;line-height:1.35;color:var(--coral);font-weight:650;margin:1.4rem 0 .8rem}
-.hero .lead{font-size:1.12rem;margin:0 0 1.8rem}
 .cta{display:flex;flex-wrap:wrap;gap:.7rem}
-
+.role{color:var(--coral);font-weight:650}
 /* Console */
 .sql{background:var(--deep);border:1px solid var(--line);border-radius:12px;overflow:hidden;min-width:0}
 .ed{position:relative;padding:1.1rem 1.2rem .2rem;font:1rem/1.6 var(--mono)}
@@ -95,18 +90,6 @@ details[open] .more b::after{content:"Close \2212"}
 .card .body{padding:0 1.5rem 1.5rem}
 .tech{font:.86rem/1.6 var(--mono);margin:1.2rem 0 0}
 
-/* Map */
-.map{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:2rem;margin-top:2rem}
-.net{position:relative;height:25rem}
-.net svg{position:absolute;inset:0;width:100%;height:100%}
-.net path{fill:none;stroke:var(--line);stroke-width:2.5;vector-effect:non-scaling-stroke}
-.net path.on{stroke:var(--gold);stroke-dasharray:7 7}
-@media(prefers-reduced-motion:no-preference){.net path.on{animation:flow .8s linear infinite}@keyframes flow{to{stroke-dashoffset:-14}}}
-.net button{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);width:29%;min-height:4.4rem;padding:.5rem;line-height:1.25;border-width:2px}
-.net button[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
-.info{background:var(--panel);border-radius:14px;padding:1.6rem;min-height:18rem}
-.info ul{margin-top:.8rem}
-
 /* Audit */
 .demo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--panel);border-radius:14px;overflow:hidden;margin:2rem 0 1rem}
 .demo svg{display:block;width:100%;height:100%;min-height:15rem;background:var(--mint)}
@@ -147,93 +130,158 @@ footer :focus-visible{outline-color:var(--ink)}
 @media(max-width:44rem){html{scroll-padding-top:5.6rem}section{padding:3.5rem 0}.hero{padding-top:2.5rem}.wrap{padding:0 1.1rem}.scan,.demo,.roles,dl,.how{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}.card,.card.w{grid-column:auto}.card summary{min-height:12rem}.scan canvas{height:11rem}dd{border:0;padding-top:0}dt{padding-bottom:.1rem}.demo .side,.copy,.info{padding:1.25rem}.net button{font-size:.84rem;width:31%;padding:.3rem}nav{gap:1.1rem}.ed{font-size:.9rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{:root{--bg:#fff;--deep:#fff;--panel:#fff;--text:#111;--soft:#444;--coral:#8a2a14;--gold:#5c4400;--mint:#0a5a44;--ink:#111;--line:#999}header{position:static}section{padding:1rem 0}button,.sql,.scan,.under,.map,.demo,.cta{display:none!important}.hero .wrap{display:block}.card,.card.w{background:#fff!important;border:1px solid #999;grid-column:1/-1}.card summary{min-height:0}footer{background:#fff}}
+/* Layout: system layers you can pull apart, then case studies you can operate */
+body{background:var(--bg)}
+header{background:none;border:0;padding:.8rem 1rem 0;pointer-events:none}
+header .wrap{pointer-events:auto;max-width:81rem;background:#062a30;border:1px solid var(--line);border-radius:16px;padding:.5rem .6rem .5rem 1rem;flex-wrap:nowrap}
+header strong{color:var(--gold);font-size:1.15rem;white-space:nowrap}
+nav a{white-space:nowrap;border-bottom:2px solid transparent}
+nav a[aria-current]{color:var(--gold);border-color:var(--gold)}
+header .btn{min-height:2.5rem;padding:.4rem .9rem;white-space:nowrap}
+html{scroll-padding-top:5.5rem}
+.top{position:relative;margin-top:-4.6rem;padding:6.5rem 0 2.5rem;overflow:hidden;background:radial-gradient(60rem 42rem at 74% 46%,#0e5058 0,transparent 70%)}
+.top .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:1rem;align-items:center;max-width:84rem}
+.top h1{font-size:clamp(2.9rem,5.2vw,4.7rem)}
+.tag{font-size:clamp(1.5rem,2.5vw,2.15rem);line-height:1.15;font-weight:650;letter-spacing:-.02em;margin:1.1rem 0 .9rem;text-wrap:balance}
+.tag em{font-style:normal;color:var(--mint)}
+.top .role{font-size:1.12rem;margin:0 0 .8rem}
+.top .lead{margin:0 0 1.6rem}
+.hub{min-width:0}
+.stage{position:relative;height:min(38rem,68vh);min-height:27rem}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;-webkit-mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent) center,linear-gradient(transparent,#000 4%,#000 96%,transparent) center;-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent),linear-gradient(transparent,#000 4%,#000 96%,transparent);mask-composite:intersect}
+.pin{position:absolute;left:0;top:0;min-height:0;padding:.35rem .75rem;font-size:.92rem;background:#f4fbf8;color:var(--ink);border:0;white-space:nowrap}
+.pin:hover,.pin.on{background:var(--gold)}
+#pause{position:absolute;right:0;top:.5rem;font-size:.88rem;min-height:2.4rem;padding:.3rem .8rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.4rem}
+.tabs button{flex:1 1 auto;min-height:2.6rem;padding:.35rem .6rem;font-size:.95rem;background:none;border:0;border-top:2px solid var(--line);border-radius:0}
+.tabs button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+#cap{min-height:3.4em;margin:.7rem 0 0;color:var(--soft);max-width:none}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem 2.5rem;padding:0;margin:0;list-style:none}
+.nums b{display:block;font-size:clamp(2.6rem,5vw,4.2rem);font-weight:800;line-height:1;letter-spacing:-.04em;color:var(--gold);margin-bottom:.5rem}
+.nums li:nth-child(2) b{color:var(--mint)}.nums li:nth-child(3) b{color:var(--coral)}.nums li:nth-child(4) b{color:var(--text)}
+.strip{padding:3.2rem 0;background:var(--deep)}
+.case{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:1.5rem 3.5rem;align-items:center;padding:4rem 0;border-top:1px solid var(--line)}
+.case:nth-of-type(even){grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.case:nth-of-type(even) .tell{order:2}
+.case h3{font-size:clamp(1.6rem,3vw,2.3rem);letter-spacing:-.02em;margin:.4rem 0 1rem}
+.case h4{color:var(--mint)}.case h4+p{margin:0}
+.st{color:var(--gold);font-weight:650;margin:0}
+.try{background:var(--deep);border:1px solid var(--line);border-radius:16px;padding:1.5rem;min-width:0}
+.try>h4{color:var(--text);margin:0 0 .9rem;font-size:1.1rem}
+.try .scan{margin:0 0 1rem;gap:1rem}.try .scan canvas{height:14rem}.try .scan h3{font-size:1rem;letter-spacing:0;margin:0 0 .6rem;flex-direction:column;gap:.1rem}
+.wide{padding:4rem 0;border-top:1px solid var(--line)}
+.wide>h3{font-size:clamp(1.6rem,3vw,2.3rem);letter-spacing:-.02em;margin:.4rem 0 .6rem}
+.pickr{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.pickr button[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.pipe{list-style:none;padding:0;margin:0}
+.pipe li{position:relative;margin:0;padding:.55rem 0 .55rem 3rem;min-height:3.9rem;color:var(--soft)}
+.pipe li b{display:block;color:var(--text)}
+.pipe li::before{content:"";position:absolute;left:.55rem;top:.85rem;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--panel);border:2px solid var(--line);z-index:1}
+.pipe li:not(:last-child)::after{content:"";position:absolute;left:1.15rem;top:1.6rem;bottom:-.9rem;width:2px;background:var(--line)}
+.pipe .ok::before{background:var(--mint);border-color:var(--mint)}.pipe .ok::after{background:var(--mint)!important}
+.pipe .no::before{background:var(--coral);border-color:var(--coral);border-radius:3px}.pipe .no span{color:var(--coral)}
+.pipe .now::before{background:var(--gold);border-color:var(--gold)}
+#verdict{min-height:4.9em;margin:1rem 0 0;padding-top:1rem;border-top:1px solid var(--line)}
+.jobs{display:grid;grid-template-columns:repeat(12,1fr);gap:.4rem;margin:0 0 1.1rem}
+.jobs i{aspect-ratio:1.5;border-radius:4px;background:var(--mint);transition:background .3s,opacity .3s;transition-delay:calc(var(--d)*8ms)}
+.jobs i.stop{background:var(--coral)}.jobs i.dup{background:none;box-shadow:inset 0 0 0 1px var(--line)}
+#jobsay{min-height:4.9em;margin:1rem 0 0}
+.swap{margin-top:1.8rem;border-collapse:collapse;width:100%;table-layout:fixed}
+.swap th,.swap td{text-align:left;padding:1.05rem 1.2rem 1.05rem 0;border-top:1px solid var(--line);vertical-align:top}
+.swap th{font-weight:650}.swap th:first-child{width:14rem}
+.swap thead th{border:0;color:var(--soft);padding-bottom:.4rem}
+.swap td:nth-child(2){color:var(--soft)}.swap td:nth-child(3){color:var(--mint);font-weight:600}
+.gantt{list-style:none;padding:0;margin:2rem 0 0;--m:5}
+.gantt li{display:grid;grid-template-columns:16rem 1fr;gap:1rem;align-items:center;margin:0;padding:.45rem 0;border-top:1px solid var(--line)}
+.gantt .lanes{display:grid;grid-template-columns:repeat(5,1fr);background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 20%)}
+.gantt .lanes b{grid-column:var(--a)/var(--b);background:var(--c,var(--mint));color:var(--ink);border-radius:6px;padding:.4rem .7rem;font-size:.92rem;font-weight:650;overflow:hidden}
+.gantt .months{border:0}.gantt .months span{padding-left:.5rem;color:var(--soft);font-size:.95rem}
+.ask{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:3rem;align-items:center}
+.nums h3{font-size:1.1rem;margin-bottom:.7rem}
+.flow{display:flex;flex-wrap:wrap;gap:.6rem 0;padding:.35rem 0}
+.flow span{position:relative;border:1px solid var(--mint);border-radius:8px;padding:.35rem .6rem;margin-right:2rem;color:var(--text);background:var(--deep)}
+.flow span:last-child{margin:0;background:var(--mint);color:var(--ink)}
+.flow span:not(:last-child)::before{content:"";position:absolute;left:100%;top:50%;width:2rem;height:2px;background:var(--line)}
+.flow span:not(:last-child)::after{content:"";position:absolute;left:100%;top:calc(50% - 3px);width:8px;height:8px;border-radius:50%;background:var(--gold)}
+@media(prefers-reduced-motion:no-preference){.flow span::after{animation:hop 1.6s linear infinite}@keyframes hop{to{transform:translateX(1.6rem)}}}
+@media(max-width:66rem){.top .wrap,.case,.case:nth-of-type(even),.ask{grid-template-columns:minmax(0,1fr)}.case:nth-of-type(even) .tell{order:0}.nums{grid-template-columns:1fr 1fr}}
+@media(max-width:44rem){header{padding:.5rem .5rem 0}header .wrap{padding:.3rem .8rem;gap:.9rem;justify-content:center}header .btn,header strong{display:none}nav{gap:1.05rem;font-size:.98rem}.stage{height:21rem;min-height:0}.pin{font-size:.8rem;padding:.25rem .5rem}.top{padding-top:6rem}.try{padding:1.1rem}.try .scan{grid-template-columns:1fr 1fr}.try .scan canvas{height:12rem}.case,.wide{padding:3rem 0}.gantt li{grid-template-columns:1fr;gap:.2rem}.gantt .months>span{display:none}.gantt .lanes b{font-size:.78rem;padding:.35rem .4rem}.swap,.swap tbody,.swap tr,.swap th,.swap td{display:block;width:auto}.swap thead{display:none}.swap tr{border-top:1px solid var(--line);padding:.9rem 0}.swap th,.swap td{border:0;padding:.1rem 0}.swap td::before{content:attr(data-l) ": ";font-weight:400;color:var(--soft)}html{scroll-padding-top:4.5rem}}
+@media print{.stage,.tabs,#cap,.try,.ask,header{display:none!important}.top{margin:0;padding:0;background:none}.top .wrap,.case{display:block}.case,.wide{padding:.8rem 0}.gantt .lanes b{border:1px solid #999}.demo{display:none!important}.card .big,.nums b{font-size:1.6rem!important}body{font-size:.9rem}}
+@media print{:root{color-scheme:light}@page{margin:14mm}.gantt .lanes b{color:#fff}.more b{display:none}.card,.copy,.gantt li,.log details,.case h4,h3{break-inside:avoid;break-after:auto}h2,h3,h4{break-after:avoid}.nums{grid-template-columns:repeat(4,1fr)}section{padding:.8rem 0}.strip{padding:.5rem 0}}
 </style>
 </head>
 <body class="nojs">
 <script>document.body.className=""</script>
-<header><div class="wrap"><strong>Neha Savekar</strong><nav aria-label="Main"><a href="#projects">Projects</a><a href="#audit">Audit apps</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="wrap"><strong>Neha S.</strong><nav aria-label="Main"><a href="#work">Work</a><a href="#issues">Problems</a><a href="#timeline">Timeline</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav><button class="btn go" id="pdf">Save as PDF</button></div></header>
 <main>
-
-<section class="hero"><div class="wrap">
+<section class="top"><div class="wrap">
 <div>
 <h1>Neha Savekar</h1>
+<p class="tag">I find what’s breaking finance systems, <em>and get it fixed.</em></p>
 <p class="role">Oracle Fusion Finance, integrations and AI audit apps</p>
-<p class="lead">I find out why finance systems are slow, wrong or missing data, then get them fixed and proven. I work for a logistics group, across databases, integrations, reporting and access.</p>
-<div class="cta"><a class="btn go" href="#projects">See projects</a><a class="btn" href="https://www.linkedin.com/in/savekar-5a8454221">LinkedIn</a><a class="btn" href="https://github.com/Nehasavekar">GitHub</a></div>
+<p class="lead">I work for a logistics group, where invoices, bank files, tax and delivery documents all have to end up right in the ERP. I trace the cause, test the fix and check the real result.</p>
+<div class="cta"><a class="btn go" href="#work">See my work</a><a class="btn" href="https://www.linkedin.com/in/savekar-5a8454221">LinkedIn</a><a class="btn" href="https://github.com/Nehasavekar">GitHub</a></div>
 </div>
-<div class="sql">
-<div class="ed js"><pre id="hl" aria-hidden="true"></pre><textarea id="q" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="SQL query. Press Enter to run." aria-describedby="msg">SELECT name, result
-FROM projects
-WHERE status = 'Live'</textarea></div>
-<div class="bar js"><button class="go" id="runq">Run</button><button data-q="SELECT problem, cause&#10;FROM issues&#10;ORDER BY problem">Issues solved</button><button data-q="SELECT *&#10;FROM skills">Skills</button><button data-q="SELECT name, tools&#10;FROM projects&#10;WHERE tools LIKE '%Python%'">Python work</button><button data-q="DROP TABLE projects">Drop table?</button></div>
-<div class="out" id="out" tabindex="0" role="region" aria-label="Query results"><table><thead><tr><th>NAME</th><th>RESULT</th></tr></thead><tbody><tr><td>AR invoice performance</td><td>30 s to 2 s per invoice</td></tr><tr><td>Job migration</td><td>72 to 51 scheduled jobs</td></tr><tr><td>Credit note integration</td><td>19 of 19 checked runs succeeded</td></tr></tbody></table></div>
-<p class="msg" id="msg" aria-live="polite">Edit the query and press Enter. Tables: projects, issues, skills.</p>
+<div class="hub js">
+<div class="stage"><canvas id="gl" role="img" aria-label="Five floating 3D layers, from audit apps at the bottom through integrations, Oracle Fusion and reports to access at the top, with records rising through them"></canvas>
+<button class="pin" data-p="audit">Audit apps</button><button class="pin" data-p="integ">Integrations</button><button class="pin" data-p="fusion">Oracle Fusion</button><button class="pin" data-p="reports">Reports</button><button class="pin" data-p="access">Access</button>
+<button id="pause">Pause</button></div>
+<div class="tabs" role="group" aria-label="Choose a system layer"><button data-v="all">All layers</button><button data-v="audit">Audit apps</button><button data-v="integ">Integrations</button><button data-v="fusion">Oracle Fusion</button><button data-v="reports">Reports</button><button data-v="access">Access</button></div>
+<p id="cap" aria-live="polite"></p>
 </div>
 </div></section>
 
-<section class="alt" id="speed"><div class="wrap">
-<h2>An invoice took 30 seconds. Now it takes about 2.</h2>
-<p>The database was reading whole tables to find a few rows. I led the investigation that found it, and four indexes fixed it.</p>
-<div class="scan">
+<section class="strip"><div class="wrap"><ul class="nums">
+<li><h3>Database performance</h3><b>91%</b>less time per AR invoice for one entity, from 29.5 to 2.5 seconds</li>
+<li><h3>Integrations</h3><b>21</b>duplicate jobs removed while moving 72 off a personal login</li>
+<li><h3>Reporting and tax</h3><b>490</b>GL accounts in one refreshable Finance workbook</li>
+<li><h3>AI audit apps</h3><b>2</b>platforms that check shipment photos, with people judging the doubtful ones</li>
+</ul></div></section>
+
+<section class="js" id="ask"><div class="wrap ask"><div><h2>Query my work</h2><p>Much of this work starts with a query, so the portfolio answers SQL. Edit the query or press a button.</p></div>
+<div class="sql">
+<div class="ed js"><pre id="hl" aria-hidden="true"></pre><textarea id="q" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="SQL query. Press Enter to run." aria-describedby="msg">SELECT name, path
+FROM flows</textarea></div>
+<div class="bar js"><button class="go" id="runq">Run</button><button data-q="SELECT name, result&#10;FROM projects&#10;WHERE status = 'Live'">Live projects</button><button data-q="SELECT problem, cause&#10;FROM issues&#10;ORDER BY problem">Issues solved</button><button data-q="SELECT *&#10;FROM skills">Skills</button><button data-q="SELECT name, tools&#10;FROM projects&#10;WHERE tools LIKE '%Python%'">Python work</button><button data-q="DROP TABLE projects">Drop table?</button></div>
+<div class="out" id="out" tabindex="0" role="region" aria-label="Query results"><table><thead><tr><th>NAME</th><th>RESULT</th></tr></thead><tbody><tr><td>AR invoice performance</td><td>30 s to 2 s per invoice</td></tr><tr><td>Job migration</td><td>72 to 51 scheduled jobs</td></tr><tr><td>Credit note integration</td><td>19 of 19 checked runs succeeded</td></tr></tbody></table></div>
+<p class="msg" id="msg" aria-live="polite">Edit the query and press Enter. Tables: flows, projects, issues, skills.</p>
+</div>
+</div></section>
+
+<section class="alt2" id="work"><div class="wrap">
+<h2>Projects you can try</h2>
+<p class="note">Live means in production with the result checked. Ready means finished and tested, awaiting adoption. Prototype means test environment only.</p>
+
+<article class="case"><div class="tell"><p class="st">Live</p><h3>AR invoice performance</h3>
+<h4>Problem</h4><p>Sending one invoice to Oracle Fusion took about 30 seconds, and up to 43 on busy days.</p>
+<h4>What I did</h4><p>I led the investigation that traced it to whole tables being read, and showed that a bigger server wouldn’t help. I then directed the rehearsal, the rollback plan and the release with the DBA.</p>
+<h4>Result</h4><p>Four indexes went live with jobs paused for only 22 seconds. All 564 job runs that day completed.</p>
+<p class="tech">Oracle 19c, AWS RDS, PL/SQL, execution plans</p></div>
+<div class="try js"><h4>Race the old way against the new</h4><div class="scan">
 <div><h3>Before: read everything <output id="o1" aria-live="off">29.5 s</output></h3><canvas id="c1" role="img" aria-label="Every block in the table is read"></canvas></div>
 <div><h3>After: use the index <output id="o2" aria-live="off">2.5 s</output></h3><canvas id="c2" role="img" aria-label="Only a few blocks are read"></canvas></div>
 </div>
 <div class="under"><button class="go" id="run">Run at real speed</button><p class="note" id="racenote">Average time per AR invoice for one legal entity: 14 days before the fix, and go-live day in November 2026. A second entity went from 30.8 to 1.4 seconds. The blocks are an illustration.</p></div>
-</div></section>
+</div></article>
 
-<section id="projects"><div class="wrap">
-<h2>Projects</h2>
-<p class="note">Live means in production with the result checked. Ready means finished and tested, awaiting adoption. Prototype means test environment only.</p>
-<div class="cards">
-<details class="card w mint"><summary><span class="big">30 s to 2 s</span><h3>AR invoice interface performance</h3><p>Found and removed the cause of slow invoice processing.</p><span class="more"><span>Live</span><b></b></span></summary><div class="body">
-<h4>What I did</h4><ul><li>Led the investigation that traced the delay to full table scans.</li><li>Showed that a larger database server would not solve it.</li><li>Directed a UAT rehearsal with the DBA, prechecks and a rollback plan.</li></ul>
-<h4>Result</h4><ul><li>Four indexes went live with the jobs paused for only 22 seconds.</li><li>All 564 job runs on go-live day completed.</li><li>Processing was still at 2–3 seconds five days later.</li></ul>
-<p class="tech">Oracle 19c, AWS RDS, PL/SQL, execution plans, DBMS_SCHEDULER</p></div></details>
+<article class="case"><div class="tell"><p class="st">Live</p><h3>Credit note integration</h3>
+<h4>Problem</h4><p>An hourly job failed 53 times in about two days. Other credit notes said “sent” but didn’t exist in Fusion.</p>
+<h4>What I did</h4><p>I traced both causes, adapted a colleague’s proposed fix, recreated the failure in UAT and ran regression tests.</p>
+<h4>Result</h4><p>The next 19 of 19 checked runs succeeded, and 12 missing credit notes were created.</p>
+<p class="tech">PL/SQL, FBDI, UCM, AutoInvoice, Oracle Receivables</p></div>
+<div class="try js"><h4>Send a sample credit note</h4>
+<div class="pickr"><button data-c="ok">Clean</button><button data-c="closed">Closed period</button><button data-c="left">Leftover file rows</button></div>
+<ol class="pipe" id="pipe"></ol><p id="verdict" aria-live="polite"></p></div></article>
 
-<details class="card w gold"><summary><span class="big">72 to 51 jobs</span><h3>Integration account and job migration</h3><p>Removed the dependency of finance integrations on one employee’s login.</p><span class="more"><span>Live</span><b></b></span></summary><div class="body">
-<h4>What I did</h4><ul><li>Coordinated an inventory of database objects, jobs and report schedules.</li><li>Tested in UAT, then approved and checked the production changes in stages.</li><li>Held the change when early login checks failed, until they passed.</li></ul>
-<h4>Result</h4><ul><li>Moved 30 production objects and 27 report schedules.</li><li>All 30 daily accounting jobs ran on the first night with the same outcomes as before.</li></ul>
-<p class="tech">Oracle Fusion, PL/SQL, ESS REST API, BI Publisher, SCIM</p></div></details>
+<article class="case"><div class="tell"><p class="st">Live</p><h3>Integration account and job migration</h3>
+<h4>Problem</h4><p>Finance integrations ran on one employee’s login. An expired password could have stopped invoicing, accounting and bank processing.</p>
+<h4>What I did</h4><p>I coordinated the inventory, tested in UAT, then approved and checked production in stages. I held the change when early login checks failed.</p>
+<h4>Result</h4><p>30 database objects and 27 report schedules moved. All 30 daily accounting jobs ran on the first night.</p>
+<p class="tech">Oracle Fusion, PL/SQL, ESS REST API, BI Publisher, SCIM</p></div>
+<div class="try js"><h4>What if that person leaves?</h4><div class="jobs" id="jobs" aria-hidden="true"></div>
+<div class="cta"><button class="go" id="shut"></button><button id="mv"></button></div><p id="jobsay" aria-live="polite"></p></div></article>
 
-<details class="card plain"><summary><span class="big">19 of 19</span><h3>Credit note integration</h3><p>Fixed an hourly job that had failed 53 times, and recovered missing credit notes.</p><span class="more"><span>Live</span><b></b></span></summary><div class="body">
-<h4>What I did</h4><ul><li>Traced the failures to leftover file rows.</li><li>Adapted a colleague’s proposed fix, recreated the failure in UAT and ran regression tests.</li><li>Checked the final Fusion transaction as well as the “sent” status.</li></ul>
-<h4>Result</h4><ul><li>The next 19 of 19 checked runs succeeded.</li><li>12 missing credit notes across four incidents were created.</li></ul>
-<p class="tech">PL/SQL, FBDI, UCM, AutoInvoice, Oracle Receivables</p></div></details>
-
-<details class="card coral"><summary><span class="big">490 accounts</span><h3>GL account analysis workbook</h3><p>One workbook that refreshes the trial balance, P&amp;L and account analysis from Fusion.</p><span class="more"><span>Ready</span><b></b></span></summary><div class="body">
-<h4>What I did</h4><ul><li>Directed the design, with a month picker, locked formulas, balance checks and a user guide.</li><li>Found a filter that silently left out data for 78 of the 245 accounts being compared.</li></ul>
-<h4>Result</h4><ul><li>Coverage grew from 195 to 490 accounts.</li><li>The trial balance agrees in all 12 months of 2026.</li></ul>
-<p class="tech">Oracle Smart View, Essbase, General Ledger, Excel</p></div></details>
-
-<details class="card plain"><summary><span class="big">4,712 vendors</span><h3>Finance reporting and tax</h3><p>Tax setup, GST reporting, emailed trial balances and vendor reconciliation.</p><span class="more"><span>Live and analysis</span><b></b></span></summary><div class="body">
-<h4>Live</h4><ul><li>Corrected a missing tax rule so that TDS under section 194Q was calculated for non-company suppliers.</li><li>Added purchase order numbers to a GST report; 292 of 296 test lines showed one.</li><li>Fixed trial balance emailing, down to one file per run in about 12 seconds.</li></ul>
-<h4>Analysis</h4><ul><li>Compared 4,712 vendor balances and traced the differences to opening balance logic.</li><li>Confirmed standard withholding tax behaviour with Oracle and documented the correct process.</li></ul>
-<p class="tech">BI Publisher, SQL, Fusion Tax, Payables, REST, Postman</p></div></details>
-
-<details class="card w plain"><summary><span class="big">81 roles</span><h3>Access, single sign-on and licences</h3><p>Company sign-in for 40+ users, plus clear role records and a licence review.</p><span class="more"><span>Live</span><b></b></span></summary><div class="body">
-<h4>What I did</h4><ul><li>Configured and tested Google sign-in in UAT, and helped move production users to company sign-in.</li><li>Produced a plain-language catalogue of 81 roles and an access matrix.</li><li>Worked with Finance and department heads on a reversible user review.</li></ul>
-<h4>Result</h4><ul><li>Accounts that were no longer needed were deactivated and checked.</li><li>An OAuth 2.0 migration across 18 services is planned, with a pilot in progress.</li></ul>
-<p class="tech">OCI IAM, SAML 2.0, OAuth 2.0, Google Workspace</p></div></details>
-
-<details class="card w plain"><summary><span class="big">Email to PO</span><h3>Finance automation</h3><p>An email-to-purchase-order assistant and an AR correction app.</p><span class="more"><span>Prototype</span><b></b></span></summary><div class="body">
-<h4>Purchase orders</h4><ul><li>Reads emails and attachments, checks the details against Oracle data and waits for human approval.</li><li>Created purchase orders in UAT; 29 automated offline tests pass.</li></ul>
-<h4>AR corrections</h4><ul><li>Exports rejected invoices to Excel and validates the corrections before upload.</li><li>Corrected test invoices were accepted in UAT in about one minute.</li></ul>
-<p class="tech">Python, Streamlit, Oracle REST, Gmail API, large language models</p></div></details>
-</div>
-
-<div class="js" style="margin-top:5rem">
-<h2>Where the work sits</h2>
-<p>A simplified view of the systems. Choose one to see what I did there.</p>
-<div class="map"><div class="net" id="net">
-<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path data-e="ops db" d="M16 14L50 50"/><path data-e="ops audit" d="M16 14H50"/><path data-e="banks db" d="M16 86L50 50"/><path data-e="db fusion" d="M50 50H84"/><path data-e="sso fusion" d="M84 14V50"/><path data-e="fusion rep" d="M84 50V86"/></svg>
-<button data-n="ops" style="--x:16%;--y:14%">Operations systems</button><button data-n="audit" style="--x:50%;--y:14%">Audit apps</button><button data-n="sso" style="--x:84%;--y:14%">Company sign-in</button><button data-n="db" style="--x:50%;--y:50%">Integration database</button><button data-n="fusion" style="--x:84%;--y:50%">Oracle Fusion</button><button data-n="banks" style="--x:16%;--y:86%">Banks</button><button data-n="rep" style="--x:84%;--y:86%">Finance reports</button>
-</div><div class="info" id="info" aria-live="polite"></div></div>
-</div>
-</div></section>
-
-<section class="alt" id="audit"><div class="wrap">
-<h2>AI checks the photos. People judge the rest.</h2>
-<p>I worked on two live apps that audit shipment photos. One checks weighing scales and the other checks delivery documents. Only the doubtful cases reach a person.</p>
+<article class="wide" id="audit"><p class="st">Live</p><h3>AI audit apps</h3>
+<p>Two apps that audit shipment photos. One checks weighing scales and the other checks delivery documents. AI reads the photos, and only the doubtful cases reach a person.</p>
 <div class="demo js" id="play">
 <svg viewBox="0 0 480 300" role="img" aria-labelledby="svgt"><title id="svgt">Weighing scale</title>
 <defs><filter id="blur"><feGaussianBlur stdDeviation="7"/></filter></defs>
@@ -274,8 +322,30 @@ WHERE status = 'Live'</textarea></div>
 <li>Directed a controlled shutdown and produced the architecture, API and operations documents.</li>
 </ul>
 <p class="tech">Python, YOLO, PaddleOCR, Flask, PostgreSQL, Linux</p></article>
-</div>
-</div></section>
+</div></article>
+
+<h2 style="margin-top:2rem">More projects</h2>
+<div class="cards">
+<details class="card w coral"><summary><span class="big">490 accounts</span><h3>GL account analysis workbook</h3><p>One workbook that refreshes the trial balance, P&amp;L and account analysis from Fusion.</p><span class="more"><span>Ready</span><b></b></span></summary><div class="body">
+<h4>What I did</h4><ul><li>Directed the design, with a month picker, locked formulas, balance checks and a user guide.</li><li>Found a filter that silently left out data for 78 of the 245 accounts being compared.</li></ul>
+<h4>Result</h4><ul><li>Coverage grew from 195 to 490 accounts.</li><li>The trial balance agrees in all 12 months of 2026.</li></ul>
+<p class="tech">Oracle Smart View, Essbase, General Ledger, Excel</p></div></details>
+<details class="card w plain"><summary><span class="big">4,712 vendors</span><h3>Finance reporting and tax</h3><p>Tax setup, GST reporting, emailed trial balances and vendor reconciliation.</p><span class="more"><span>Live and analysis</span><b></b></span></summary><div class="body">
+<h4>Live</h4><ul><li>Corrected a missing tax rule so that TDS under section 194Q was calculated for non-company suppliers.</li><li>Added purchase order numbers to a GST report; 292 of 296 test lines showed one.</li><li>Fixed trial balance emailing, down to one file per run in about 12 seconds.</li></ul>
+<h4>Analysis</h4><ul><li>Compared 4,712 vendor balances and traced the differences to opening balance logic.</li><li>Confirmed standard withholding tax behaviour with Oracle and documented the correct process.</li></ul>
+<p class="tech">BI Publisher, SQL, Fusion Tax, Payables, REST, Postman</p></div></details>
+<details class="card w plain"><summary><span class="big">81 roles</span><h3>Access, single sign-on and licences</h3><p>Company sign-in for 40+ users, plus clear role records and a licence review.</p><span class="more"><span>Live</span><b></b></span></summary><div class="body">
+<h4>What I did</h4><ul><li>Configured and tested Google sign-in in UAT, and helped move production users to company sign-in.</li><li>Produced a plain-language catalogue of 81 roles and an access matrix.</li><li>Worked with Finance and department heads on a reversible user review.</li></ul>
+<h4>Result</h4><ul><li>Accounts that were no longer needed were deactivated and checked.</li><li>An OAuth 2.0 migration across 18 services is planned, with a pilot in progress.</li></ul>
+<p class="tech">OCI IAM, SAML 2.0, OAuth 2.0, Google Workspace</p></div></details>
+<details class="card w mint"><summary><span class="big">Email to PO</span><h3>Finance automation</h3><p>An email-to-purchase-order assistant and an AR correction app.</p><span class="more"><span>Prototype</span><b></b></span></summary><div class="body">
+<h4>Purchase orders</h4><ul><li>Reads emails and attachments, checks the details against Oracle data and waits for human approval.</li><li>Created purchase orders in UAT; 29 automated offline tests pass.</li></ul>
+<h4>AR corrections</h4><ul><li>Exports rejected invoices to Excel and validates the corrections before upload.</li><li>Corrected test invoices were accepted in UAT in about one minute.</li></ul>
+<p class="tech">Python, Streamlit, Oracle REST, Gmail API, large language models</p></div></details>
+</div></div></section>
+
+<section class="alt" id="change"><div class="wrap"><h2>Before and after</h2>
+<table class="swap"><thead><tr><th scope="col">Process</th><th scope="col">Before</th><th scope="col">After</th></tr></thead><tbody><tr><th scope="row">AR invoices</th><td data-l="Before">About 30 seconds each</td><td data-l="After">About 2 seconds each</td></tr><tr><th scope="row">Scheduled jobs</th><td data-l="Before">72 jobs tied to one employee’s login</td><td data-l="After">51 jobs on an integration account</td></tr><tr><th scope="row">Credit note job</th><td data-l="Before">53 failures in about two days</td><td data-l="After">19 of 19 checked runs succeeded</td></tr><tr><th scope="row">GL analysis</th><td data-l="Before">195 accounts covered</td><td data-l="After">490 accounts, loaded in one refresh</td></tr><tr><th scope="row">Trial balance email</th><td data-l="Before">One wrong setting made 5,632 outputs</td><td data-l="After">One file per run, in about 12 seconds</td></tr></tbody></table></div></section>
 
 <section id="issues"><div class="wrap">
 <h2>What would you check first?</h2>
@@ -289,6 +359,10 @@ WHERE status = 'Live'</textarea></div>
 <details><summary><h3>Bank statements were not reaching Fusion</h3><span class="more"><b></b></span></summary><div class="body"><p><b>Cause:</b> included a wrong wallet path.</p><p><b>Outcome:</b> the path was corrected and the backlog loaded.</p></div></details>
 <details><summary><h3>A bank’s API started rejecting requests</h3><span class="more"><b></b></span></summary><div class="body"><p><b>Cause:</b> our own status check was using up the daily limit.</p><p><b>Outcome:</b> the cause was proven and the check switched off.</p></div></details>
 </div></div></section>
+
+
+<section id="timeline"><div class="wrap"><h2>August to December 2026</h2><p>Work often overlapped. Gold marks work that is ready or a prototype.</p>
+<ol class="gantt"><li class="months" aria-hidden="true"><span></span><div class="lanes"><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div></li><li><span>AI audit apps</span><div class="lanes"><b style="--a:1;--b:4">Two platforms</b></div></li><li><span>AR invoice performance</span><div class="lanes"><b style="--a:3;--b:5">30 s to 2 s</b></div></li><li><span>Integration and job migration</span><div class="lanes"><b style="--a:3;--b:6">72 to 51 jobs</b></div></li><li><span>Finance reporting and tax</span><div class="lanes"><b style="--a:3;--b:6">Tax, GST, balances</b></div></li><li><span>Access and single sign-on</span><div class="lanes"><b style="--a:3;--b:6">40+ users moved</b></div></li><li><span>Credit note integration</span><div class="lanes"><b style="--a:4;--b:6">19 of 19 runs</b></div></li><li><span>GL analysis workbook</span><div class="lanes"><b style="--a:4;--b:6;--c:var(--gold)">490 accounts</b></div></li><li><span>Finance automation</span><div class="lanes"><b style="--a:5;--b:6;--c:var(--gold)">In test</b></div></li></ol></div></section>
 
 <section class="alt" id="skills"><div class="wrap">
 <h2>Skills</h2>
@@ -310,6 +384,7 @@ WHERE status = 'Live'</textarea></div>
 </main>
 <footer id="contact"><div class="wrap">
 <h2>Let’s talk</h2>
+<p>Want to know more about any of this work? Find me on LinkedIn.</p>
 <p class="links"><a href="https://www.linkedin.com/in/savekar-5a8454221">LinkedIn</a><a href="https://github.com/Nehasavekar">GitHub</a></p>
 <p>Covers 2026, mainly August to December. Company, bank, customer and employee names, code and financial figures are left out.</p>
 </div></footer>
@@ -342,6 +417,7 @@ issues:T(['problem','cause','fix'],[
 ['Bank API rejecting requests','Status check used the daily limit','Check switched off']]),
 skills:T(['area','tools'],[
 ['Oracle Fusion','Receivables, Payables, GL, Cash, Tax'],['Database','Oracle 19c, PostgreSQL, SQL, PL/SQL'],['Integration','REST, SOAP, FBDI, UCM, ESS'],['Reporting','BI Publisher, Smart View, Excel'],['Tax and banking','TDS, GST, BAI2'],['Security','OCI IAM, SAML, OAuth 2.0'],['AI','YOLO, OCR, Python prototypes'],['Operations','Linux, Docker, incident investigation']])};
+DB.flows=T(['name','path'],[['AR invoices','Staging tables > PL/SQL > SOAP call > Fusion Receivables'],['Credit notes','FBDI file > UCM upload > AutoInvoice > Checked in Fusion'],['Weight audit','Scale photo > YOLO finds display > OCR reads it > Compare > Reviewer']]);
 var KW=/^(select|from|where|and|or|not|like|order|by|asc|desc|limit|fetch|first|rows?|only|count|drop|table|delete|update|insert|into|set|truncate|alter|create)$/i;
 function fail(c,m){throw {sql:c+': '+m}}
 function parse(src){
@@ -358,7 +434,7 @@ else if(low()==='count'&&t[i+1]==='('){if(t[i+2]!=='*'||t[i+3]!==')')fail('ORA-0
 else do{if(!t[i]||low()==='from'||low()===',')fail('ORA-00936','missing expression');cols.push(low());i++}while(eat(','));
 need('from','ORA-00923','FROM keyword not found where expected');
 var name=low();i++;
-if(!Object.prototype.hasOwnProperty.call(DB,name))fail('ORA-00942','table or view does not exist. Try projects, issues or skills.');
+if(!Object.prototype.hasOwnProperty.call(DB,name))fail('ORA-00942','table or view does not exist. Try flows, projects, issues or skills.');
 var rows=DB[name].slice(),known=Object.keys(rows[0]);
 function col(c){if(known.indexOf(c)<0)fail('ORA-00904','"'+c.toUpperCase()+'": invalid identifier. Columns: '+known.join(', ')+'.');return c}
 if(cols)cols.forEach(col);
@@ -378,14 +454,15 @@ if(i<t.length)fail('ORA-00933','SQL command not properly ended near "'+t[i]+'"')
 if(count)return {cols:['count(*)'],rows:[{'count(*)':String(rows.length)}]};
 if(lim!==null)rows=rows.slice(0,+lim);
 return {cols:cols||known,rows:rows}}
+function flow(s){var d=el('td'),f=el('div');f.className='flow';s.split(' > ').forEach(function(n){f.appendChild(el('span',n))});d.appendChild(f);return d}
 var q=$('q'),hl=$('hl'),out=$('out'),msg=$('msg');
 function paint(){hl.textContent='';(q.value.match(/'(?:[^']|'')*'?|[A-Za-z_]\w*|\d+|\s+|[^]/g)||[]).forEach(function(x){
 var c=x[0]==="'"?'s':/^\d/.test(x)?'n':KW.test(x)?'k':'';if(c){var s=el('span',x);s.className=c;hl.appendChild(s)}else hl.appendChild(document.createTextNode(x))});hl.appendChild(document.createTextNode('\u200b'))}
 function exec(){out.textContent='';out.scrollTop=0;
 try{var r=parse(q.value),tb=el('table'),h=el('tr'),b=el('tbody'),th=el('thead');
 r.cols.forEach(function(c){h.appendChild(el('th',c.toUpperCase()))});th.appendChild(h);tb.appendChild(th);
-r.rows.forEach(function(x,n){var tr=el('tr');tr.style.setProperty('--i',n);r.cols.forEach(function(c){tr.appendChild(el('td',x[c]))});b.appendChild(tr)});
-tb.appendChild(b);out.appendChild(tb);msg.textContent=(r.rows.length||'No')+(r.rows.length===1?' row':' rows')+' selected. Edit the query and press Enter. Tables: projects, issues, skills.'}
+r.rows.forEach(function(x,n){var tr=el('tr');tr.style.setProperty('--i',n);r.cols.forEach(function(c){tr.appendChild(c==='path'?flow(x[c]):el('td',x[c]))});b.appendChild(tr)});
+tb.appendChild(b);out.appendChild(tb);msg.textContent=(r.rows.length||'No')+(r.rows.length===1?' row':' rows')+' selected. Edit the query and press Enter. Tables: flows, projects, issues, skills.'}
 catch(e){if(!e.sql)throw e;var p=el('p',e.sql);p.className='err';out.appendChild(p);msg.textContent='Query failed. '+e.sql}}
 q.oninput=paint;q.onkeydown=function(e){if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();exec()}};
 $('runq').onclick=exec;all('[data-q]').forEach(function(b){b.onclick=function(){q.value=b.dataset.q;paint();exec()}});
@@ -416,20 +493,96 @@ run.onclick=function(){touched=true;if(raf){rest();run.textContent='Run at real 
 rest();addEventListener('resize',function(){if(!raf)draw(A)});
 if(!calm&&'IntersectionObserver'in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();if(!touched)start()}},{threshold:.6});io.observe($('c2'))}
 
-/* ---- Systems map ---- */
-var N={
-db:['Integration database',['Found the full table scans that slowed AR invoices, and directed the fix.','Moved finance jobs off a personal login and removed duplicates, from 72 jobs to 51.','Fixed an hourly credit note job that had failed 53 times.']],
-fusion:['Oracle Fusion',['Checked that invoices and credit notes really existed, as well as being marked as sent.','Corrected a missing tax rule for TDS under section 194Q.','Produced a plain-language catalogue of 81 roles.']],
-ops:['Operations systems',['Supported the invoice and credit note flows that carry operations data into Finance.','Checked delivery totals against Salesforce.']],
-audit:['Audit apps',['Owned the Proof of Delivery Audit platform until the autumn 2026 handover.','Worked on platform engineering and operations for Weight Audit.']],
-sso:['Company sign-in',['Configured and tested Google sign-in in UAT.','Helped move 40+ production users to company sign-in.','Planned an OAuth 2.0 migration across 18 services.']],
-banks:['Banks',['Corrected a wallet path that blocked statements, and had the backlog loaded.','Proved that our own status check was using up a bank’s daily API limit.','Compared a bank’s new payment API with the old one.']],
-rep:['Finance reports',['Directed a refreshable workbook covering 490 GL accounts.','Compared 4,712 vendor balances to explain a mismatch between reports.','Fixed trial balance emails, down to one file per run.']]};
-function pick(n){all('#net button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.n===n)});
-all('#net path').forEach(function(p){p.setAttribute('class',p.dataset.e.split(' ').indexOf(n)<0?'':'on')});
-var I=$('info'),u=el('ul');I.textContent='';I.appendChild(el('h3',N[n][0]));N[n][1].forEach(function(x){u.appendChild(el('li',x))});I.appendChild(u)}
-all('#net button').forEach(function(b){b.onclick=function(){pick(b.dataset.n)}});pick('db');
+/* ---- System layers: a small WebGL scene, no libraries. Each layer is a plate; records rise through them ---- */
+(function(){
+var cv=$('gl'),gl=cv.getContext('webgl',{antialias:true,alpha:true,premultipliedAlpha:true}),stage=cv.parentNode;
+var ORD=['audit','integ','fusion','reports','access'];
+var CAP={all:'The systems I work across, one layer each. Records rise from the audit photos, through the integrations and Oracle Fusion, to the reports. Choose a layer to see my part.',
+audit:'Audit apps: AI reads delivery documents and weighing scales. I ran the delivery document platform and worked on engineering and operations for the weight one.',
+integ:'Integrations: I led the fix that took an invoice from about 30 seconds to 2, and moved 72 jobs off one employee’s login.',
+fusion:'Oracle Fusion: I check that a transaction really exists here, because a “sent” status isn’t proof. I also corrected tax setup.',
+reports:'Finance reports: I directed a workbook covering 490 GL accounts and traced why two vendor balance reports disagreed.',
+access:'Access: I tested company sign-in, helped move 40+ users to it and wrote a plain-language guide to 81 roles.'};
+var want='all',pause=calm,go=function(){};
+function view(n){want=n;all('[data-v]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===n)});all('[data-p]').forEach(function(b){b.classList.toggle('on',b.dataset.p===n)});$('cap').textContent=CAP[n];go()}
+all('[data-v],[data-p]').forEach(function(b){b.onclick=function(){var n=b.dataset.v||b.dataset.p;view(b.dataset.p&&want===n?'all':n)}});view('all');
+if(!gl){stage.hidden=true;return}
+var D=[],W=[.93,.98,.96],T=[.16,.5,.54],T2=[.07,.29,.33],PL=[.06,.25,.29],INK=[.02,.12,.14],CO=[1,.5,.39],GO=[1,.76,.2],MI=[.42,.86,.7],Z=3.1;
+function v(p,n,c,e){D.push(p[0],p[1],p[2],n[0],n[1],n[2],c[0],c[1],c[2],e||0)}
+function quad(a,b,c,d,n,k,e){[a,b,c,a,c,d].forEach(function(p){v(p,n,k,e)})}
+function box(x,y,z,w,h,d,k,e){var a=x-w/2,b=x+w/2,l=y,t=y+h,f=z+d/2,r=z-d/2;
+quad([a,l,f],[b,l,f],[b,t,f],[a,t,f],[0,0,1],k,e);quad([b,l,r],[a,l,r],[a,t,r],[b,t,r],[0,0,-1],k,e);quad([b,l,f],[b,l,r],[b,t,r],[b,t,f],[1,0,0],k,e);
+quad([a,l,r],[a,l,f],[a,t,f],[a,t,r],[-1,0,0],k,e);quad([a,t,f],[b,t,f],[b,t,r],[a,t,r],[0,1,0],k,e);quad([a,l,r],[b,l,r],[b,l,f],[a,l,f],[0,-1,0],k,e)}
+function cyl(x,y,z,r,h,k,e){for(var i=0,n=28;i<n;i++){var a=i/n*6.2832,b=(i+1)/n*6.2832,A=[Math.cos(a),0,Math.sin(a)],B=[Math.cos(b),0,Math.sin(b)];
+function q(o,yy){return [x+o[0]*r,yy,z+o[2]*r]}v(q(A,y),A,k,e);v(q(B,y),B,k,e);v(q(B,y+h),B,k,e);v(q(A,y),A,k,e);v(q(B,y+h),B,k,e);v(q(A,y+h),A,k,e);v([x,y+h,z],[0,1,0],k,e);v(q(B,y+h),[0,1,0],k,e);v(q(A,y+h),[0,1,0],k,e)}}
+function mesh(f){var s=D.length/10;f();return [s,D.length/10-s]}
+function plate(c){return mesh(function(){box(0,-.16,0,Z*2,.16,Z*2,PL);[-1,1].forEach(function(s){box(0,-.18,s*Z,Z*2+.12,.2,.07,c,1);box(s*Z,-.18,0,.07,.2,Z*2+.12,c,1)});
+for(var i=-2;i<3;i++){box(i*1.05,0,0,.025,.006,Z*1.9,T2,1);box(0,0,i*1.05,Z*1.9,.006,.025,T2,1)}})}
+var PLT=[plate(CO),plate(GO),plate(W),plate(MI),plate(T)];
+var BODY=[
+mesh(function(){[[-1.7,-1.5],[1.5,-1.7],[-1.6,1.6],[1.7,1.4]].forEach(function(p,i){box(p[0],0,p[1],.9,.6,.9,CO);box(p[0],0,p[1],.2,.61,.91,W)});box(0,0,0,1.5,.34,1.5,W);box(0,.34,0,1.1,.5,.9,CO);box(0,.34,0,.24,.51,.91,W);box(0,.08,.76,.8,.18,.03,MI,1)}),
+mesh(function(){[[-1.5,-1.2],[1.5,-1.2],[0,1.3]].forEach(function(p,i){for(var j=0;j<3;j++){cyl(p[0],j*.33,p[1],.72,.26,i===2?GO:W);cyl(p[0],j*.33+.26,p[1],.64,.07,T)}});box(0,.01,-1.2,1.7,.05,.1,GO,1);box(-.75,.01,.05,.1,.05,2.4,GO,1);box(.75,.01,.05,.1,.05,2.4,GO,1)}),
+mesh(function(){for(var i=0;i<4;i++)for(var j=0;j<4;j++){var h=[.3,.55,.4,.75,.6,.95,.5,.35,.45,.7,1.05,.5,.3,.6,.4,.8][i*4+j];box(-1.8+i*1.2,0,-1.8+j*1.2,.98,h,.98,i===2&&j===2?CO:(i+j)%3?W:T)}}),
+mesh(function(){box(0,0,0,5.2,.05,1.1,INK);box(0,0,1.9,5.2,.05,.9,INK);box(0,0,-1.9,5.2,.05,.9,INK)}),
+mesh(function(){box(0,0,0,1.7,1.15,.8,GO);box(-.5,1.15,0,.2,.55,.3,W);box(.5,1.15,0,.2,.55,.3,W);box(0,1.62,0,1.2,.2,.3,W);box(0,.42,.41,.22,.4,.03,INK);box(0,.42,-.41,.22,.4,.03,INK);
+[[-2,-2],[2,-2],[-2,2],[2,2],[-2.2,0],[2.2,0]].forEach(function(p){cyl(p[0],0,p[1],.38,.12,T);cyl(p[0],.12,p[1],.2,.14,MI,1)})})];
+var bar=mesh(function(){box(0,0,0,.5,1,.55,MI)}),barc=mesh(function(){box(0,0,0,.5,1,.55,CO)}),barg=mesh(function(){box(0,0,0,.5,1,.55,GO)}),rec=mesh(function(){box(0,0,0,.3,.05,.4,[1,1,1],1)}),tail=mesh(function(){box(0,0,0,.04,1,.04,GO,1)}),beam=mesh(function(){box(0,0,0,1.7,.05,.05,MI,1)}),ring=mesh(function(){box(0,0,.85,1.7,.04,.05,GO,1);box(0,0,-.85,1.7,.04,.05,GO,1);box(.85,0,0,.05,.04,1.7,GO,1);box(-.85,0,0,.05,.04,1.7,GO,1)});
+function sh(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+var pr=gl.createProgram();
+gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec3 p,n;attribute vec4 c;uniform mat4 M;uniform vec3 O,S;uniform float A,Y;varying vec4 k;varying vec2 w;varying float s;void main(){vec3 q=p*S+O;s=A;if(A>.5){q.xz+=max(q.y-Y,0.)*vec2(-.35,-.5);q.y=Y+.014;}w=q.xz;float l=.58+.44*max(dot(n,normalize(vec3(.4,1.,.55))),0.);k=vec4(c.rgb*mix(l,1.,c.a),1.);gl_Position=M*vec4(q,1.);}'));
+gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,'precision highp float;varying vec4 k;varying vec2 w;varying float s;void main(){if(s>.5){if(abs(w.x)>3.05||abs(w.y)>3.05)discard;gl_FragColor=vec4(.03,.15,.18,1.);}else gl_FragColor=k;}'));
+gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){stage.hidden=true;return}
+gl.useProgram(pr);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(D),gl.STATIC_DRAW);
+[['p',3,0],['n',3,12],['c',4,24]].forEach(function(a){var l=gl.getAttribLocation(pr,a[0]);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,a[1],gl.FLOAT,false,40,a[2])});
+var U={};['M','O','S','A','Y'].forEach(function(n){U[n]=gl.getUniformLocation(pr,n)});gl.enable(gl.DEPTH_TEST);
+function put(m,x,y,z,a,b,c){gl.uniform3f(U.O,x,y,z);gl.uniform3f(U.S,a||1,b||1,c||1);gl.drawArrays(gl.TRIANGLES,m[0],m[1])}
+var GAP=2.15,Y=[0,1,2,3,4].map(function(i){return (i-2)*GAP}),foc=0,zm=1,time=4,last=0,nud=0,aim=0,id=0,seen=true;
+function solid(i){put(BODY[i],0,Y[i],0);if(i===3)for(var r=0;r<3;r++)for(var j=0;j<7;j++)put(r===1&&j===4?barc:r===2?barg:bar,-2.1+j*.7,Y[3]+.05,(r-1)*1.9,1,.3+.1*j*(r===1?1:.6)+.2*Math.sin(time*.9+j*1.1+r*2)+.15,1)}
+function draw(){var w=cv.clientWidth,h=cv.clientHeight,d=Math.min(devicePixelRatio||1,2);if(!w)return;
+if(cv.width!==Math.round(w*d)||cv.height!==Math.round(h*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d)}
+gl.viewport(0,0,cv.width,cv.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+var yaw=.7+time*.1+nud,k=Math.min(w/12.6,h/12.9)*zm*2,a=k/w,b=k/h,sy=Math.sin(yaw),cy=Math.cos(yaw),sp=Math.sin(.46),cp=Math.cos(.46),sx=w<520?.24:.16;
+var R=[cy,0,-sy],Up=[-sy*sp,cp,-cy*sp],F=[sy*cp,sp,cy*cp];
+gl.uniformMatrix4fv(U.M,false,[R[0]*a,Up[0]*b,-F[0]*.025,0,0,Up[1]*b,-F[1]*.025,0,R[2]*a,Up[2]*b,-F[2]*.025,0,-sx,-foc*Up[1]*b,foc*F[1]*.025,1]);
+for(var i=0;i<5;i++){gl.uniform1f(U.A,0);put(PLT[i],0,Y[i],0);gl.uniform1f(U.A,1);gl.uniform1f(U.Y,Y[i]);solid(i);gl.uniform1f(U.A,0);solid(i)}
+put(beam,0,Y[0]+.95,Math.sin(time*1.8)*.55);var g=(time*.35)%1,gi=Math.floor((time*.35)%5);put(ring,0,Y[gi]+.05,0,1+g*2.4,1,1+g*2.4);
+for(i=0;i<16;i++){var e=(time*.055+i/16)%1,yy=Y[0]+(Y[4]-Y[0])*e,an=i*2.4,rx=Math.cos(an)*(i%2?2.55:2.75),rz=Math.sin(an)*(i%2?2.75:2.55);put(rec,rx,yy,rz);put(tail,rx,yy-.75,rz,1,.7,1)}
+all('[data-p]').forEach(function(el){var n=ORD.indexOf(el.dataset.p),y=h/2-((Y[n]-foc)*Up[1])*k/2,x=w/2*(1-sx)+Math.min(w*.5,4.75*k/2),ew=el.offsetWidth;x=Math.min(w-ew,x);var off=y<14||y>h-14;el.style.visibility=off?'hidden':'';el.style.transform='translate('+x.toFixed(1)+'px,'+(y-el.offsetHeight/2).toFixed(1)+'px)'})}
+function frame(now){id=0;var t=Math.min(.05,(now-last)/1000);last=now;if(!pause)time+=t;var n=ORD.indexOf(want),e=calm?1:Math.min(1,t*4.5),mv=0;
+for(var i=0;i<5;i++){var g=(i-2)*GAP+(n<0||i===n?0:(i<n?-1:1)*1.9),df=g-Y[i];mv+=Math.abs(df);Y[i]+=df*e}
+var f=(n<0?.35:(n-2)*GAP+.45)-foc,z=(n<0?1:1.45)-zm,u=aim-nud;foc+=f*e;zm+=z*e;nud+=u*e;draw();
+if(seen&&!document.hidden&&(!pause||mv+Math.abs(f)+Math.abs(z)+Math.abs(u)>.004))go()}
+go=function(){if(!id)id=requestAnimationFrame(frame)};
+$('pause').textContent=pause?'Play':'Pause';
+$('pause').onclick=function(){pause=!pause;this.textContent=pause?'Play':'Pause';go()};
+if(!calm)stage.addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;var r=stage.getBoundingClientRect();aim=-((e.clientX-r.left)/r.width-.5)*.7;go()});
+stage.addEventListener('pointerleave',function(){aim=0;go()});
+addEventListener('resize',go);document.addEventListener('visibilitychange',go);
+cv.addEventListener('webglcontextlost',function(){stage.hidden=true});
+if('IntersectionObserver'in window)new IntersectionObserver(function(e){seen=e[0].isIntersecting;if(seen)go()}).observe(cv);
+go()})();
 
+/* ---- Credit note walk-through (made-up samples of real causes) ---- */
+var ST=['Credit note raised','Integration job','File sent to Fusion','AutoInvoice import','Check in Fusion'];
+var CASES={ok:[['Ready to send','ok'],['One matching file found','ok'],['Marked as sent','ok'],['Imported','ok'],['The credit note exists','ok'],'Done. The status and the real transaction agree.'],
+closed:[['Ready to send','ok'],['One matching file found','ok'],['Marked as sent','ok'],['Rejected: the accounting period is closed','no'],['Not found','no'],'“Sent” only meant that Fusion had accepted the file. Checking the final transaction is how the missing credit notes were found.'],
+left:[['Ready to send','ok'],['ORA-01422: more than one row found','no'],['Not reached',''],['Not reached',''],['Not found','no'],'File rows left over from earlier runs broke the lookup. After the fix, each run reads only its own files.']};
+var tm=0;function walk(n){clearInterval(tm);all('[data-c]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.c===n)});var C=CASES[n],ol=$('pipe'),i=0;ol.textContent='';$('verdict').textContent='';
+var li=ST.map(function(s){var l=el('li');l.appendChild(el('b',s));l.appendChild(el('span','Waiting'));ol.appendChild(l);return l});
+function step(){if(i<5){li[i].className=C[i][1];li[i].lastChild.textContent=C[i][0];i++;if(i<5&&!calm)li[i].className='now'}else{clearInterval(tm);$('verdict').textContent=C[5]}}
+if(calm){while(i<5)step();step()}else{li[0].className='now';tm=setInterval(step,520)}}
+all('[data-c]').forEach(function(b){b.onclick=function(){walk(b.dataset.c)}});walk('closed');
+
+/* ---- Job migration ---- */
+var jb=$('jobs'),moved=false,shut=false,ji=[];for(var j=0;j<72;j++){var c=el('i');c.style.setProperty('--d',j);jb.appendChild(c);ji.push(c)}
+function jobs(){ji.forEach(function(e,n){e.className=moved&&n>=51?'dup':!moved&&shut?'stop':''});
+$('mv').textContent=moved?'Undo the move':'Move the jobs';$('shut').textContent=shut?'Reopen the login':'Close the employee’s login';
+$('jobsay').textContent=moved?(shut?'The login is closed and all 51 jobs keep running. After the real change, the 12 runs checked straight afterwards succeeded.':'51 jobs on an integration account. The 21 empty spaces were duplicates. Now close the login.'):(shut?'All 72 jobs are at risk, because they depend on one person’s login. Move them to see the difference.':'72 scheduled jobs, all tied to one employee’s login. What happens if it is closed?')}
+$('mv').onclick=function(){moved=!moved;jobs()};$('shut').onclick=function(){shut=!shut;jobs()};jobs();
+
+/* ---- Menu highlight and PDF ---- */
+$('pdf').onclick=function(){print()};
+if('IntersectionObserver'in window){var nv=all('nav a'),ob=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)nv.forEach(function(a){if(a.hash==='#'+e.target.id)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})})},{rootMargin:'-35% 0px -60% 0px'});nv.forEach(function(a){var t=$(a.hash.slice(1));if(t)ob.observe(t)})}
 /* ---- Reviewer demo: invented samples ---- */
 var C=[{d:'12.40',r:'12.40 kg',a:'m',w:'It matches. The app clears photos like this by itself, so a reviewer never sees them.'},
 {d:'18.65',r:'16.85 kg',a:'x',w:'It doesn’t match. Two digits were swapped when the weight was typed, so this goes to a reviewer.'},
